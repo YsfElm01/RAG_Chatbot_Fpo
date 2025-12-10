@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot FPO - Faculté Polydisciplinaire de Ouarzazate</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo-section">
+                    <div class="logo">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="title-section">
+                        <h1>Assistant FPO</h1>
+                        <p>Faculté Polydisciplinaire de Ouarzazate</p>
+                    </div>
+                </div>
+                <div class="status-indicator">
+                    <div class="status-dot"></div>
+                    <span>En ligne</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Chat Container -->
+        <div class="chat-container">
+            <div class="chat-messages" id="chatMessages">
+                <div class="message bot-message">
+                    <div class="message-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="message-content">
+                        <div class="message-bubble">
+                            <p>Bonjour ! Je suis l'assistant virtuel de la Faculté Polydisciplinaire de Ouarzazate. Comment puis-je vous aider aujourd'hui ?</p>
+                            <div class="quick-actions">
+                                <button class="quick-btn" onclick="sendQuickMessage('Quelles sont les filières en licence ?')">
+                                    <i class="fas fa-book"></i> Filières
+                                </button>
+                                <button class="quick-btn" onclick="sendQuickMessage('Comment s\'inscrire ?')">
+                                    <i class="fas fa-user-plus"></i> Inscription
+                                </button>
+                                <button class="quick-btn" onclick="sendQuickMessage('Calendrier des examens')">
+                                    <i class="fas fa-calendar"></i> Examens
+                                </button>
+                            </div>
+                        </div>
+                        <div class="message-time">Maintenant</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Typing Indicator -->
+            <div class="typing-indicator" id="typingIndicator" style="display: none;">
+                <div class="message-avatar">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <div class="typing-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Input Area -->
+        <div class="input-area">
+            <div class="input-container">
+                <input type="text" id="messageInput" placeholder="Tapez votre question ici..." autocomplete="off">
+                <button id="sendButton" class="send-button">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+            <div class="input-footer">
+                <p><i class="fas fa-info-circle"></i> Posez vos questions sur les filières, inscriptions, examens et services de la FPO</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
+

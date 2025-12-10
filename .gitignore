@@ -1,0 +1,48 @@
+# Fichiers Python compilés
+*.pyc
+*.pyo
+__pycache__/
+
+# Environnements virtuels
+env/
+venv/
+*.env
+
+# Fichiers de configuration de l'IDE
+.vscode/
+.idea/
+*.iml
+
+# Fichiers de log
+*.log
+
+# Fichiers de base de données
+*.sqlite3
+*.db
+
+# Fichiers de tests (si tu utilises pytest ou un autre outil)
+*.coveragerc
+*.tox/
+.coverage
+nosetests.xml
+test-reports/
+
+# Fichiers liés à Docker (si tu utilises Docker)
+docker-compose.override.yml
+Dockerfile.*
+
+# Fichiers .env (souvent utilisés pour stocker des variables d’environnement)
+.env
+.env.local
+.env.production
+
+# Bibliothèques installées (si tu utilises un gestionnaire comme pipenv ou poetry)
+Pipfile.lock
+poetry.lock
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Fichiers générés par Jupyter (si tu utilises des notebooks)
+.ipynb_checkpoints/
